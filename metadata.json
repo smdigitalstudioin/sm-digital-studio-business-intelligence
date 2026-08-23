@@ -1,0 +1,6 @@
+{
+  "name": "SM Digital Studio - Sales & Business Intelligence",
+  "description": "Premium Sales & Business Intelligence Dashboard for SM Digital Studio with interactive analytics, regional performance, customer segmentation, real CSV export, and filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
